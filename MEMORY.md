@@ -14,3 +14,6 @@ One line per note. Read this first, then open the notes that matter for the task
 
 ## Reference
 - [Memory setup](notes/memory-setup.md) — how memory syncs across PC/phone, the /save skill, Obsidian vaults
+
+## Devices
+- [Galaxy S10+ custom ROM](notes/galaxy-s10plus-custom-rom.md) — SM-G975F on a ColorOS port, flashing gotchas
