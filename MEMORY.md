@@ -9,6 +9,8 @@ One line per note. Read this first, then open the notes that matter for the task
 - [dpq-workshop-website](notes/dpq-workshop-website.md) — DPQ Workshop site: stack, state, zip deploy to EdgeOne
 - [DPQ company facts](notes/dpq-company-facts.md) — exact contact info and facts for DPQ, never invent
 
+- [Dashboard mod](notes/dashboard-mod.md) - the user's /bang mod: source, how to update
+
 ## Feedback
 - [Design taste](notes/design-taste-american-editorial.md) — American/Shopify-Editions scroll style, reference sites, avoid YAAS font
 
