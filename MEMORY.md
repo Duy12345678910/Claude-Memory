@@ -17,3 +17,4 @@ One line per note. Read this first, then open the notes that matter for the task
 
 ## Devices
 - [Galaxy S10+ custom ROM](notes/galaxy-s10plus-custom-rom.md) — SM-G975F on a ColorOS port, flashing gotchas
+- [Windows PC specs](notes/windows-pc-specs.md) - weak GPU, CPU-only encoding, OBS setup
