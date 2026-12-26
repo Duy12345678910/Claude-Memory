@@ -13,3 +13,5 @@ metadata:
 - Design asked for on 2026-12-26: white plus several colours, high-end, not raw-looking. Version 1.2.0 did this.
 
 See [[design-taste-american-editorial]].
+
+Version 2.0.0 (2026-12-26) added a "liquid glass" theme over a vector redraw of the user's terracotta picture (`hooks/look.ts`); `/kinh` toggles it.
