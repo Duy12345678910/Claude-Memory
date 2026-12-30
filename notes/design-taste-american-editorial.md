@@ -13,6 +13,8 @@ The user wants web designs to look "American, like Shopify Editions 2026": bold,
   - yaas-energy.com: copy its scroll storytelling, but **never use its font**
 - They like realistic wood textures, infinite or looping scroll, and pinned scroll scenes.
 - The user writes casually ("bro", "ts", "ur fine") and mixes English and Vietnamese. They prefer fewer mistakes over speed.
+- (2026-12-30) Wants every section to have its own element that moves and can be played with, never "glowing AI slop", and no scroll lag.
+- (2026-12-30) Mouse label "Kéo": faint while idle, fully hidden while dragging, and only on things that are really dragged.
 
 **Why:** Stated by the user during the DPQ redesign on 2026-11-08.
 **How to apply:** Use this for any UI work for this user. Check on phones (375px) as well as desktop, with no sideways scroll.
