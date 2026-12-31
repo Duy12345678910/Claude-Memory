@@ -15,3 +15,5 @@ metadata:
 See [[design-taste-american-editorial]].
 
 Version 2.0.0 (2026-12-26) added a "liquid glass" theme over a vector redraw of the user's terracotta picture (`hooks/look.ts`); `/kinh` toggles it.
+
+Version 2.1.0 (2026-12-31): the user asked to delete the theme, so the liquid glass look, `/kinh` and `look.ts` were removed; the dashboard stays. Old copy: `C:\Users\azzce\Documents\mods\bang-dieu-khien-backup-2.0.1`.
