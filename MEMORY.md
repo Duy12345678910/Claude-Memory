@@ -9,6 +9,7 @@ One line per note. Read this first, then open the notes that matter for the task
 - [dpq-workshop-website](notes/dpq-workshop-website.md) — DPQ Workshop site: stack, state, zip deploy to EdgeOne
 - [DPQ company facts](notes/dpq-company-facts.md) — exact contact info and facts for DPQ, never invent
 
+- [Huddle app](notes/huddle-app.md) — user's own multi-Claude map app: source, build, router gotcha
 - [Dashboard mod](notes/dashboard-mod.md) - the user's /bang mod: source, how to update
 
 ## Feedback
